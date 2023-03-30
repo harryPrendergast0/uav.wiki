@@ -14,3 +14,9 @@ A custom battery was built using Molicel P26A Li-Ion cells. These cells have a v
 
 ## Ecal Simulation:
 ![Gauges](https://github.com/harryPrendergast0/uav/blob/main/Ecal%20Gauge.png)
+### Load Gauge:
+10.4 is well within the load rating of the molicel battery.
+### Hover Flight Time;
+43.2 Minutes meets the requirements and some
+### Eletric Power:
+801 Watts is on the higher end, however this is at the maximum power and will not be maintained for long periods of time due to the required hover power only needing to be 98W
