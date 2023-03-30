@@ -1,1 +1,5 @@
-## The Drone
+## The Drone:
+
+Due to the high payload requirements the drone must produce high trust, this could be achieved in either two ways, spin small props really fast, or spin larger props slower. Option two works out far more efficient and therefore larger props where to be used. In order to spin large props, the frame must be able to provide adequate clearance between props. A hexacopter had an advantage over a quad as it would mean higher redundancy to engine loss as well as requiring smaller motors. To accomadate these needs an 850mm frame was to be used and so i settled on the ZD850mm. 
+
+Using simulation data i selected the DJI 4114 400kv motors swinging a 1555 prop these motors could provide aproximatly 2.5kg of thrust each. Using my good friends in china I managed to source 6 motors from china for $25 each, significantly less than djis almost $200 price tag.
