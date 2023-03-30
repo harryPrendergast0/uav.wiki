@@ -12,6 +12,16 @@ The objective of this project is to develop a fully autonomous UAV designed to c
 * Have at least 3kg payload capacity
 * Hexacopter for engine redundancy
 
-## Feasabilty:
+## Feasibility:
+All the requirements i have stated are feasible as I have done extensive research on each aspect as well as past experience.
 
+## Outcomes:
+Meets all the requirements
+
+
+
+
+
+
+ 
 
