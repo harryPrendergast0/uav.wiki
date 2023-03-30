@@ -18,7 +18,7 @@ All the requirements i have stated are feasible as I have done extensive researc
 ## Outcomes:
 Meets all the requirements
 
-![Gauges](https://github.com/harryPrendergast0/uav/blob/main/Ecal%20Gauge.png)
+
 
 
 
