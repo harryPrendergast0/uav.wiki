@@ -8,3 +8,9 @@ Using simulation data, the DJI 4114 400kv motors with a 1555 prop were selected.
 
 ## Battery Construction
 A custom battery was built using Molicel P26A Li-Ion cells. These cells have a very high discharge current of 35amps per parallel, significantly higher than what is typically seen in 18650 cells. The battery consists of 6s 8p for a total of 56 cells. The battery also has a built-in BMS to manage power to and from the drone, making the self-charging process easier.
+
+***
+
+
+
+![Gauges](https://github.com/harryPrendergast0/uav/blob/main/Ecal%20Gauge.png)
