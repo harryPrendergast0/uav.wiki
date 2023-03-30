@@ -1,7 +1,10 @@
 ## The Drone:
 
-Due to the high payload requirements the drone must produce high trust, this could be achieved in either two ways, spin small props really fast, or spin larger props slower. Option two works out far more efficient and therefore larger props where to be used. In order to spin large props, the frame must be able to provide adequate clearance between props. A hexacopter had an advantage over a quad as it would mean higher redundancy to engine loss as well as requiring smaller motors. To accomadate these needs an 850mm frame was to be used and so i settled on the ZD850mm. 
+## Frame Selection
+This project aims to build a drone capable of carrying a high payload. To achieve this, a high level of thrust needs to be produced. Spinning larger props at a slower speed is the preferred method to achieve this. An 850mm frame, specifically the ZD850mm frame, is used.
 
-Using simulation data i selected the DJI 4114 400kv motors swinging a 1555 prop these motors could provide aproximatly 2.5kg of thrust each. Using my good friends in china I managed to source 6 motors from china for $25 each, significantly less than djis almost $200 price tag.
+## Motor Selection
+Using simulation data, the DJI 4114 400kv motors with a 1555 prop were selected. These motors can provide approximately 2.5kg of thrust each, which is sufficient for carrying a high payload. Instead of buying them from DJI for almost $200, 6 motors were sourced from China for $25 each.
 
-Battey, I enslaved athur to build me a battery using his spot welder. This battery would be constructed of Molicel P26A Li-Ion cells due to their extremely high discharge current of 35amps per parralell which is unheard of from an 18650. The battery would be 6s 8p for a total of 56cells. The battery would have a built in BMS in order manage battery from the drone to make the slef charginf significantly easier.
+## Battery Construction
+A custom battery was built using Molicel P26A Li-Ion cells. These cells have a very high discharge current of 35amps per parallel, significantly higher than what is typically seen in 18650 cells. The battery consists of 6s 8p for a total of 56 cells. The battery also has a built-in BMS to manage power to and from the drone, making the self-charging process easier.
