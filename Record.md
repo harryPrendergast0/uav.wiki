@@ -23,3 +23,5 @@ A custom battery was built using Molicel P26A Li-Ion cells. These cells have a v
 
 ***
 ![](https://github.com/harryPrendergast0/uav/blob/main/Ecal%20Stats.png)
+![](https://github.com/harryPrendergast0/uav/blob/main/Ecal%20Range.png)
+![](https://github.com/harryPrendergast0/uav/blob/main/Ecal%20Current.png)
