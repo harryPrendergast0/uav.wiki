@@ -5,7 +5,7 @@ This project aims to build a drone capable of carrying a high payload. To achiev
 
 ## Motor Selection
 Using simulation data, the DJI 4114 400kv motors with a 1555 prop were selected. These motors can provide approximately 2.5kg of thrust each, which is sufficient for carrying a high payload. Instead of buying them from DJI for almost $200, 6 motors were sourced from China for $25 each.
-
+### Motor Specs:
 KV -------------------------------------------------------400
 
 Configu-ration ----------------------------------------24N22P
