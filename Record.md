@@ -20,3 +20,6 @@ A custom battery was built using Molicel P26A Li-Ion cells. These cells have a v
 43.2 Minutes meets the requirements and some
 ### Eletric Power:
 801 Watts is on the higher end, however this is at the maximum power and will not be maintained for long periods of time due to the required hover power only needing to be 98W
+
+***
+![](https://github.com/harryPrendergast0/uav/blob/main/Ecal%20Stats.png)
