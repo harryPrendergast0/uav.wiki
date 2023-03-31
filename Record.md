@@ -5,6 +5,27 @@ This project aims to build a drone capable of carrying a high payload. To achiev
 
 ## Motor Selection
 Using simulation data, the DJI 4114 400kv motors with a 1555 prop were selected. These motors can provide approximately 2.5kg of thrust each, which is sufficient for carrying a high payload. Instead of buying them from DJI for almost $200, 6 motors were sourced from China for $25 each.
+KV -------------------------------------------------------400
+
+Configu-ration ----------------------------------------24N22P
+
+Shaft Diameter --------------------------------------5mm
+
+Motor Dimension(Dia.*Len) ---------------------Φ46х35
+
+Weight(g) ---------------------------------------------150g
+
+ldle current(10)@10v(A) --------------------------0.5A
+
+No.of Cells(Lipo) -----------------------------------4-8S
+
+Max Continuous current(A)180S --------------30A
+
+Max Continuous Power(W)180S -------------950W
+
+Max. efficiency current (6-15A) --------------->85%
+
+internal resistance --------------------------------62mΩ
 
 ## Battery Construction
 A custom battery was built using Molicel P26A Li-Ion cells. These cells have a very high discharge current of 35amps per parallel, significantly higher than what is typically seen in 18650 cells. The battery consists of 6s 8p for a total of 56 cells. The battery also has a built-in BMS to manage power to and from the drone, making the self-charging process easier.
