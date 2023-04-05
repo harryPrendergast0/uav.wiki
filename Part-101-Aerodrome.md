@@ -10,3 +10,9 @@ To be able to fly within 4 km of an aerodrome, you must also hold an appropriate
 You must also have an observer with you while flying, who will be responsible for maintaining situational awareness and providing you with information about any other aircraft that may be approaching or operating nearby.
 
 When flying near an aerodrome, always stay well clear of all other aircraft, and never operate over an active runway strip or area where aircraft taxi. Control line model aircraft must also remain clear of such areas.
+
+## Fiordland College:
+Fiordland college falls within two aerodromes, although no recognized on Airshare, Southernlakes lake front helipads and hangers as well as Wings & waters Warf are all within 4km of Fiordland College(refer to map below)
+![](https://github.com/harryPrendergast0/uav/blob/main/Aerodrome.jpg)
+
+Under part 101 UAVs may be operated within 4km of these aerodromes if certain conditions are met. Unfortunately, Fiordland College cannot be used for shielded operations due to the lack of substantial barriers capable of stopping an aircraft in the event of a fly-away. However, if an agreement is obtained from the aerodrome operator and the UAV flight is conducted under the direct supervision of a qualified pilot(part 61, Microlight or glider certificate), then UAV flights may be conducted within 4 km of an aerodrome, including Fiordland College.
