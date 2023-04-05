@@ -24,8 +24,13 @@ Under part 101 UAVs may be operated within 4km of these aerodromes if certain co
 ### Date of issue: 29/3/2023
 ### Medical Expiry: 22/08/2026
 
+***
+
 ## Wings & Water:
 ### Email:
+
+
+
 Subject: Request for Approval to Fly UAV in Vicinity of Wings & Water
 
 Dear Ivan/Kylie Krippner,
@@ -44,6 +49,8 @@ Harry Prendergast,
 Fiordland College
 
 ### Email sent waiting for response
+
+***
 
 ## Southern Lakes Helicopters:
 ### Email:
