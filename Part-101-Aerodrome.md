@@ -18,7 +18,7 @@ Fiordland college falls within two aerodromes, although no recognized on Airshar
 Under part 101 UAVs may be operated within 4km of these aerodromes if certain conditions are met. Unfortunately, Fiordland College cannot be used for shielded operations due to the lack of substantial barriers capable of stopping an aircraft in the event of a fly-away. However, if an agreement is obtained from the aerodrome operator and the UAV flight is conducted under the direct supervision of a qualified pilot(part 61, Microlight or glider certificate), then UAV flights may be conducted within 4 km of an aerodrome, including Fiordland College.
 
 ## Microlight Certificate:
-### Harry Prendergast
+### Certificate holder: Harry Prendergast
 ### Member number: 6704
 ### CMV Number: 14504
 ### Date of issue: 29/3/2023
