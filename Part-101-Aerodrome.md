@@ -23,3 +23,44 @@ Under part 101 UAVs may be operated within 4km of these aerodromes if certain co
 ### CMV Number: 14504
 ### Date of issue: 29/3/2023
 ### Medical Expiry: 22/08/2026
+
+## Wings & Water:
+### Email:
+Subject: Request for Approval to Fly UAV in Vicinity of Wings & Water
+
+Dear Ivan/Kylie Krippner,
+
+I am reaching out to discuss the possibility of obtaining an agreement to fly a UAV at Fiordland College under the regulations outlined in Part 101 of the Civil Aviation Authority. The purpose of these flights is to test a drone that is being developed as part of a school project.
+
+I will be operating the UAV below an altitude of 50 meters above ground level, and all flights will be conducted within the boundaries of the school. Additionally, I will be operating under the direct supervision of a licensed pilot("Part 61 pilot licence, a glider or microlight pilot certificate, or an unmanned aircraft pilot certificate issued by an approved organisation or approved Part 141 training provider."-CAA).  Doing so would meet the requirements of the CAA to operate a UAV within 4km of an aerodrome, assuming we come to an agreement.
+
+I would greatly appreciate the opportunity to discuss this matter further and provide any additional information that may be required. Please let me know if this is something that could be accommodated.
+
+Thank you for your time and consideration.
+
+Sincerely,
+
+Harry Prendergast,
+Fiordland College
+
+### Email sent waiting for response
+
+## Southern Lakes Helicopters:
+### Email:
+Subject: Request for Approval to Fly UAV in Vicinity of Southern Lakes Helicopters
+
+Dear Southern Lakes Helicopters,
+
+I am reaching out to discuss the possibility of obtaining an agreement to fly a UAV at Fiordland College under the regulations outlined in Part 101 of the Civil Aviation Authority. The purpose of these flights is to test a drone that is being developed as part of a school project.
+
+I will be operating the UAV below an altitude of 50 meters above ground level, and all flights will be conducted within the boundaries of the school. Additionally, I will be operating under the direct supervision of a licensed pilot("Part 61 pilot licence, a glider or microlight pilot certificate, or an unmanned aircraft pilot certificate issued by an approved organisation or approved Part 141 training provider."-CAA). Doing so would meet the requirements of the CAA to operate a UAV within 4km of an aerodrome, assuming we come to an agreement.
+
+I would greatly appreciate the opportunity to discuss this matter further and provide any additional information that may be required. Please let me know if this is something that could be accommodated.
+
+Thank you for your time and consideration.
+
+Sincerely,
+
+Harry Prendergast,
+Fiordland College
+
