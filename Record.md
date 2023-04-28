@@ -56,3 +56,7 @@ The drone is now in a a flyable state, all tuning has been completed both manual
 RTL functions have been tested and work reliably. This also means the fully autonomous functions should also be working
 ![](https://github.com/harryPrendergast0/uav/blob/main/photos/Drone%20flying.jpg)
 
+### 28/04/2023:
+A 5.8ghz VTX has been temporally attached to send live video data to fpv goggles this apears to be working well. As well as this a gopro camera has been attached to record on board video. Below is a screen capture from this:
+![](https://github.com/harryPrendergast0/uav/blob/main/photos/Areial%20view%20house.jpg)
+
