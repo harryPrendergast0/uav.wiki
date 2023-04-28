@@ -65,4 +65,4 @@ A 5.8ghz VTX has been temporally attached to send live video data to fpv goggles
 I am considering installing a Digital video transmission system to live broadcast higher definition footage rather than the standard analog. 
 A new Raspberry Pi model 4b 4gb has been purchased along with a 13mp 16mm camera to be used for open cv as well as image capture. 
 
-A larger higher capacity battery is currently being built consisting of 48cells, 6 in series and 8 in parallel the total expected capacity is 
+A larger higher capacity battery is currently being built consisting of 48cells, 6 in series and 8 in parallel the total expected capacity is 20,000mah with 17,000mah being usable. This is estimated to give a consirderably higher flight time than the current battery as well as a much higher thrust to weight ratio. The expected hover flight of aproximatly 45 minutes
