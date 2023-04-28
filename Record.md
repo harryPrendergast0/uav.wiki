@@ -59,6 +59,10 @@ RTL functions have been tested and work reliably. This also means the fully auto
 ***
 
 ### 28/04/2023:
-A 5.8ghz VTX has been temporally attached to send live video data to fpv goggles this apears to be working well. As well as this a gopro camera has been attached to record on board video. Below is a screen capture from this:
+A 5.8ghz VTX has been temporally attached to send live video data to fpv goggles this appears to be working well, this allows the operator to have a live view of the drone as it fly's its autonomous course. As well as this a gopro camera has been attached to record on board video. Below is a screen capture from this:
 ![](https://github.com/harryPrendergast0/uav/blob/main/photos/Areial%20view%20house.jpg)
+
+I am considering installing a Digital video transmission system to live broadcast higher definition footage rather than the standard analog. 
+A new Raspberry Pi model 4b 4gb has been purchased along with a 13mp 16mm camera to be used for open cv as well as image capture. 
+
 
