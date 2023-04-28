@@ -47,3 +47,12 @@ A custom battery was built using Molicel P26A Li-Ion cells. These cells have a v
 ![](https://github.com/harryPrendergast0/uav/blob/main/Ecal%20Stats.png)
 ![](https://github.com/harryPrendergast0/uav/blob/main/Ecal%20Range.png)
 ![](https://github.com/harryPrendergast0/uav/blob/main/Ecal%20Current.png)
+
+
+***
+### 2/04/2023:
+The drone is now in a a flyable state, all tuning has been completed both manual and autotune. It was exoeriecing some issues in auto tune do the to drones large size, however some manual tuning solved this. 
+
+RTL functions have been tested and work reliably. This also means the fully autonomous functions should also be working
+![](https://github.com/harryPrendergast0/uav/blob/main/photos/Drone%20flying.jpg)
+
