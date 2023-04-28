@@ -65,4 +65,4 @@ A 5.8ghz VTX has been temporally attached to send live video data to fpv goggles
 I am considering installing a Digital video transmission system to live broadcast higher definition footage rather than the standard analog. 
 A new Raspberry Pi model 4b 4gb has been purchased along with a 13mp 16mm camera to be used for open cv as well as image capture. 
 
-
+A larger higher capacity battery is currently being built consisting of 48cells, 6 in series and 8 in parallel the total expected capacity is 
